@@ -1,0 +1,56 @@
+{
+  "hmc_item_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "5, 5",
+            "h_alignment": "left",
+            "rows": [
+              [
+                "hmc_menu_single_coins",
+                "hmc_menu_h_coin_lines",
+                "hmc_menu_h_coin_rings",
+                "hmc_menu_blue_coin_boxes",
+                "hmc_menu_red_coins",
+                "hmc_menu_1up_block",
+                "hmc_menu_1up_trigger"
+              ],
+              [
+                "hmc_menu_freestanding_star",
+                "hmc_menu_metal_box",
+                "hmc_menu_monty_moles",
+                "hmc_menu_mr_is",
+                "hmc_menu_scuttlebugs",
+                "hmc_menu_snufits",
+                "hmc_menu_swoops",
+                "hmc_menu_swimming_beast",
+                "hmc_menu_chessboard_platforms",
+                "hmc_menu_purple_switch"
+              ],
+              [
+                "hmc_menu_mario_triple_jump",
+                "hmc_menu_mario_long_jump",
+                "hmc_menu_mario_backflip",
+                "hmc_menu_mario_side_flip",
+                "hmc_menu_mario_wall_kick",
+                "hmc_menu_mario_dive",
+                "hmc_menu_mario_ground_pound",
+                "hmc_menu_mario_kick",
+                "hmc_menu_mario_climb",
+                "hmc_menu_mario_ledge_grab"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

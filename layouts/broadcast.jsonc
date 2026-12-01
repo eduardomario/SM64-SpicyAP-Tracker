@@ -33,6 +33,10 @@
           {
             "type": "layout",
             "key": "bbh_item_grid"
+          },
+          {
+            "type": "layout",
+            "key": "hmc_item_grid"
           }
         ]
       }

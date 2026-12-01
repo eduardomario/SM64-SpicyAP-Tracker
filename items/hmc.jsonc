@@ -1,0 +1,169 @@
+[
+  // Collectables
+  {
+    "name": "Single Coins",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "codes": "hmc_menu_single_coins"
+  },
+  {
+    "name": "Horizontal Coin Lines",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "codes": "hmc_menu_h_coin_lines"
+  },
+  {
+    "name": "Horizontal Coin Rings",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "codes": "hmc_menu_h_coin_rings"
+  },
+  {
+    "name": "Blue Coin Box",
+    "type": "toggle",
+    "img": "images/items/collectables/blue_coin.png",
+    "codes": "hmc_menu_blue_coin_boxes"
+  },
+  {
+    "name": "Red Coins",
+    "type": "toggle",
+    "img": "images/items/collectables/red_coin.png",
+    "codes": "hmc_menu_red_coins"
+  },
+  {
+    "name": "1UP Block",
+    "type": "toggle",
+    "img": "images/items/blocks/yellow_box.png",
+    "codes": "hmc_menu_1up_block"
+  },
+  {
+    "name": "1UP Trigger",
+    "type": "toggle",
+    "img": "images/items/triggers/1up_trigger.png",
+    "codes": "hmc_menu_1up_trigger"
+  },
+
+  // Stars or Missions
+  {
+    "name": "Freestanding Stars",
+    "type": "toggle",
+    "img": "images/items/objects/power_star.png",
+    "codes": "hmc_menu_freestanding_star"
+  },
+  {
+    "name": "Metal Cap Box",
+    "type": "toggle",
+    "img": "images/items/blocks/green_box.png",
+    "codes": "hmc_menu_metal_box"
+  },
+  {
+    "name": "Monty Moles",
+    "type": "toggle",
+    "img": "images/items/enemies/monty_mole.png",
+    "codes": "hmc_menu_monty_moles"
+  },
+  {
+    "name": "Mr Is",
+    "type": "toggle",
+    "img": "images/items/enemies/mr_i.png",
+    "codes": "hmc_menu_mr_is"
+  },
+  {
+    "name": "Scuttlebugs",
+    "type": "toggle",
+    "img": "images/items/enemies/scuttlebug.png",
+    "codes": "hmc_menu_scuttlebugs"
+  },
+  {
+    "name": "Snufits",
+    "type": "toggle",
+    "img": "images/items/enemies/snufit.png",
+    "codes": "hmc_menu_snufits"
+  },
+  {
+    "name": "Swoops",
+    "type": "toggle",
+    "img": "images/items/enemies/swoop.png",
+    "codes": "hmc_menu_swoops"
+  },
+  {
+    "name": "Swimming Beast",
+    "type": "toggle",
+    "img": "images/items/character/dorrie.png",
+    "codes": "hmc_menu_swimming_beast"
+  },
+  {
+    "name": "Chessboard Platforms",
+    "type": "toggle",
+    "img": "images/items/objects/hmc_lift.png",
+    "codes": "hmc_menu_chessboard_platforms"
+  },
+  {
+    "name": "Purple Switch",
+    "type": "toggle",
+    "img": "images/items/objects/purple_switch.png",
+    "codes": "hmc_menu_purple_switch"
+  },
+
+  // Movement
+  {
+    "name": "Triple jump",
+    "type": "toggle",
+    "img": "images/items/mario/triple_jump.jpg",
+    "codes": "hmc_menu_mario_triple_jump"
+  },
+  {
+    "name": "Long jump",
+    "type": "toggle",
+    "img": "images/items/mario/long_jump.jpg",
+    "codes": "hmc_menu_mario_long_jump"
+  },
+  {
+    "name": "Backflip",
+    "type": "toggle",
+    "img": "images/items/mario/backflip.jpg",
+    "codes": "hmc_menu_mario_backflip"
+  },
+  {
+    "name": "Side flip",
+    "type": "toggle",
+    "img": "images/items/mario/side_flip.png",
+    "codes": "hmc_menu_mario_side_flip"
+  },
+  {
+    "name": "Wall kick",
+    "type": "toggle",
+    "img": "images/items/mario/wall_kick.png",
+    "codes": "hmc_menu_mario_wall_kick"
+  },
+  {
+    "name": "Dive",
+    "type": "toggle",
+    "img": "images/items/mario/dive.png",
+    "codes": "hmc_menu_mario_dive"
+  },
+  {
+    "name": "Ground pound",
+    "type": "toggle",
+    "img": "images/items/mario/ground_pound.jpg",
+    "codes": "hmc_menu_mario_ground_pound"
+  },
+  {
+    "name": "Kick",
+    "type": "toggle",
+    "img": "images/items/mario/kick.png",
+    "codes": "hmc_menu_mario_kick"
+  },
+  {
+    "name": "Climb",
+    "type": "toggle",
+    "img": "images/items/mario/climb.jpg",
+    "codes": "hmc_menu_mario_climb"
+  },
+  {
+    "name": "Ledge grab",
+    "type": "toggle",
+    "img": "images/items/mario/ledge_grab.jpg",
+    "codes": "hmc_menu_mario_ledge_grab"
+  }
+]

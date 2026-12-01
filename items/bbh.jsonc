@@ -51,7 +51,7 @@
     "codes": "bbh_menu_freestanding_star"
   },
   {
-    "name": "Vanish Box",
+    "name": "Vanish Cap Box",
     "type": "toggle",
     "img": "images/items/blocks/blue_box.png",
     "codes": "bbh_menu_vanish_box"
@@ -59,13 +59,13 @@
   {
     "name": "Staircase",
     "type": "toggle",
-    "img": "images/items/enemies/mr_blizzard.png",
+    "img": "images/items/objects/brick_pillar.png",
     "codes": "bbh_menu_staircase"
   },
   {
     "name": "Merry Go",
     "type": "toggle",
-    "img": "images/items/enemies/mr_blizzard.png",
+    "img": "images/items/objects/merry_go.png",
     "codes": "bbh_menu_merry_go"
   },
   {
