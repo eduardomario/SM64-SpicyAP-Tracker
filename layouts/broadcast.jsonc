@@ -29,6 +29,10 @@
           {
             "type": "layout",
             "key": "ccm_item_grid"
+          },
+          {
+            "type": "layout",
+            "key": "bbh_item_grid"
           }
         ]
       }

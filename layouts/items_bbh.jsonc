@@ -1,0 +1,55 @@
+{
+  "bbh_item_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "5, 5",
+            "h_alignment": "left",
+            "rows": [
+              [
+                "bbh_menu_blue_coin_boxes",
+                "bbh_menu_10_coin_blocks",
+                "bbh_menu_red_coins",
+                "bbh_menu_1up_block",
+                "bbh_menu_1up",
+                "bbh_menu_crate_boxes",
+                "bbh_menu_crazy_boxes"
+              ],
+              [
+                "bbh_menu_freestanding_star",
+                "bbh_menu_vanish_box",
+                "bbh_menu_staircase",
+                "bbh_menu_merry_go",
+                "bbh_menu_boos",
+                "bbh_menu_bookends",
+                "bbh_menu_mr_is",
+                "bbh_menu_scuttlebugs",
+                "bbh_menu_big_boos"
+              ],
+              [
+                "bbh_menu_mario_triple_jump",
+                "bbh_menu_mario_long_jump",
+                "bbh_menu_mario_backflip",
+                "bbh_menu_mario_side_flip",
+                "bbh_menu_mario_wall_kick",
+                "bbh_menu_mario_dive",
+                "bbh_menu_mario_ground_pound",
+                "bbh_menu_mario_kick",
+                "bbh_menu_mario_climb",
+                "bbh_menu_mario_ledge_grab"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

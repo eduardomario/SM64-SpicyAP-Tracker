@@ -1,0 +1,163 @@
+[
+  // Collectables
+  {
+    "name": "Blue Coin Box",
+    "type": "toggle",
+    "img": "images/items/collectables/blue_coin.png",
+    "codes": "bbh_menu_blue_coin_boxes"
+  },
+  {
+    "name": "10 Coin Blocks",
+    "type": "toggle",
+    "img": "images/items/blocks/yellow_box.png",
+    "codes": "bbh_menu_10_coin_blocks"
+  },
+  {
+    "name": "Red Coins",
+    "type": "toggle",
+    "img": "images/items/collectables/red_coin.png",
+    "codes": "bbh_menu_red_coins"
+  },
+  {
+    "name": "1UP Block",
+    "type": "toggle",
+    "img": "images/items/blocks/yellow_box.png",
+    "codes": "bbh_menu_1up_block"
+  },
+  {
+    "name": "1UP",
+    "type": "toggle",
+    "img": "images/items/collectables/1up.png",
+    "codes": "bbh_menu_1up"
+  },
+  {
+    "name": "Crate Box",
+    "type": "toggle",
+    "img": "images/items/blocks/crate_box.png",
+    "codes": "bbh_menu_crate_boxes"
+  },
+  {
+    "name": "Crazy Box",
+    "type": "toggle",
+    "img": "images/items/blocks/crazy_box.png",
+    "codes": "bbh_menu_crazy_boxes"
+  },
+
+  // Stars or Missions
+  {
+    "name": "Freestanding Stars",
+    "type": "toggle",
+    "img": "images/items/objects/power_star.png",
+    "codes": "bbh_menu_freestanding_star"
+  },
+  {
+    "name": "Vanish Box",
+    "type": "toggle",
+    "img": "images/items/blocks/blue_box.png",
+    "codes": "bbh_menu_vanish_box"
+  },
+  {
+    "name": "Staircase",
+    "type": "toggle",
+    "img": "images/items/enemies/mr_blizzard.png",
+    "codes": "bbh_menu_staircase"
+  },
+  {
+    "name": "Merry Go",
+    "type": "toggle",
+    "img": "images/items/enemies/mr_blizzard.png",
+    "codes": "bbh_menu_merry_go"
+  },
+  {
+    "name": "Boos",
+    "type": "toggle",
+    "img": "images/items/enemies/boo.png",
+    "codes": "bbh_menu_boos"
+  },
+  {
+    "name": "Bookends",
+    "type": "toggle",
+    "img": "images/items/enemies/bookend.png",
+    "codes": "bbh_menu_bookends"
+  },
+  {
+    "name": "Mr Is",
+    "type": "toggle",
+    "img": "images/items/enemies/mr_i.png",
+    "codes": "bbh_menu_mr_is"
+  },
+  {
+    "name": "Scuttlebugs",
+    "type": "toggle",
+    "img": "images/items/enemies/scuttlebug.png",
+    "codes": "bbh_menu_scuttlebugs"
+  },
+  {
+    "name": "Big Boos",
+    "type": "toggle",
+    "img": "images/items/enemies/boo.png",
+    "codes": "bbh_menu_big_boos"
+  },
+
+  // Movement
+  {
+    "name": "Triple jump",
+    "type": "toggle",
+    "img": "images/items/mario/triple_jump.jpg",
+    "codes": "bbh_menu_mario_triple_jump"
+  },
+  {
+    "name": "Long jump",
+    "type": "toggle",
+    "img": "images/items/mario/long_jump.jpg",
+    "codes": "bbh_menu_mario_long_jump"
+  },
+  {
+    "name": "Backflip",
+    "type": "toggle",
+    "img": "images/items/mario/backflip.jpg",
+    "codes": "bbh_menu_mario_backflip"
+  },
+  {
+    "name": "Side flip",
+    "type": "toggle",
+    "img": "images/items/mario/side_flip.png",
+    "codes": "bbh_menu_mario_side_flip"
+  },
+  {
+    "name": "Wall kick",
+    "type": "toggle",
+    "img": "images/items/mario/wall_kick.png",
+    "codes": "bbh_menu_mario_wall_kick"
+  },
+  {
+    "name": "Dive",
+    "type": "toggle",
+    "img": "images/items/mario/dive.png",
+    "codes": "bbh_menu_mario_dive"
+  },
+  {
+    "name": "Ground pound",
+    "type": "toggle",
+    "img": "images/items/mario/ground_pound.jpg",
+    "codes": "bbh_menu_mario_ground_pound"
+  },
+  {
+    "name": "Kick",
+    "type": "toggle",
+    "img": "images/items/mario/kick.png",
+    "codes": "bbh_menu_mario_kick"
+  },
+  {
+    "name": "Climb",
+    "type": "toggle",
+    "img": "images/items/mario/climb.jpg",
+    "codes": "bbh_menu_mario_climb"
+  },
+  {
+    "name": "Ledge grab",
+    "type": "toggle",
+    "img": "images/items/mario/ledge_grab.jpg",
+    "codes": "bbh_menu_mario_ledge_grab"
+  }
+]

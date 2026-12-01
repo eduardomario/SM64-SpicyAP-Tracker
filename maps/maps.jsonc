@@ -46,5 +46,11 @@
     "location_size": 36,
     "location_border_thickness": 4,
     "img": "images/maps/ccm.png"
+  },
+  {
+    "name": "bbh",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/bbh.png"
   }
 ]
