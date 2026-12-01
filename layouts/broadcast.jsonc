@@ -25,6 +25,10 @@
           {
             "type": "layout",
             "key": "jrb_item_grid"
+          },
+          {
+            "type": "layout",
+            "key": "ccm_item_grid"
           }
         ]
       }

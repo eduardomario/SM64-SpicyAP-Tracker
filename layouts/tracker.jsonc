@@ -149,6 +149,41 @@
               ]
             }
           ]
+        },
+        {
+          "title": "Cool, Cool Mountain",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "ccm_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "ccm"
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

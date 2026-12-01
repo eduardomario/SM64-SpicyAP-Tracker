@@ -1,0 +1,57 @@
+{
+  "ccm_item_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "5, 5",
+            "h_alignment": "left",
+            "rows": [
+              [
+                "ccm_menu_single_coins",
+                "ccm_menu_single_blue_coins",
+                "ccm_menu_blue_coin_boxes",
+                "ccm_menu_h_coin_lines",
+                "ccm_menu_coin_arrows",
+                "ccm_menu_v_coin_lines",
+                "ccm_menu_red_coins",
+                "ccm_menu_1up_block",
+                "ccm_menu_1up",
+                "ccm_menu_1up_trigger"
+              ],
+              [
+                "ccm_menu_freestanding_star",
+                "ccm_menu_cannons",
+                "ccm_menu_snowman_body",
+                "ccm_menu_big_penguin",
+                "ccm_menu_baby_penguin",
+                "ccm_menu_bob_omb_buddy",
+                "ccm_menu_mr_blizzards",
+                "ccm_menu_spindrifts"
+              ],
+              [
+                "ccm_menu_mario_triple_jump",
+                "ccm_menu_mario_long_jump",
+                "ccm_menu_mario_backflip",
+                "ccm_menu_mario_side_flip",
+                "ccm_menu_mario_wall_kick",
+                "ccm_menu_mario_dive",
+                "ccm_menu_mario_ground_pound",
+                "ccm_menu_mario_kick",
+                "ccm_menu_mario_climb",
+                "ccm_menu_mario_ledge_grab"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

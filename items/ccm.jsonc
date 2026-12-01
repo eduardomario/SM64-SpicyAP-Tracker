@@ -1,0 +1,175 @@
+[
+  // Collectables
+  {
+    "name": "Single Coins",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "codes": "ccm_menu_single_coins"
+  },
+  {
+    "name": "Blue Coins",
+    "type": "toggle",
+    "img": "images/items/collectables/blue_coin.png",
+    "codes": "ccm_menu_single_blue_coins"
+  },
+  {
+    "name": "Blue Coin Box",
+    "type": "toggle",
+    "img": "images/items/collectables/blue_coin.png",
+    "codes": "ccm_menu_blue_coin_boxes"
+  },
+  {
+    "name": "Horizontal Coin Lines",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "codes": "ccm_menu_h_coin_lines"
+  },
+  {
+    "name": "Coin Arrow",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "codes": "ccm_menu_coin_arrows"
+  },
+  {
+    "name": "Vertical Coin Lines",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "codes": "ccm_menu_v_coin_lines"
+  },
+  {
+    "name": "Red Coins",
+    "type": "toggle",
+    "img": "images/items/collectables/red_coin.png",
+    "codes": "ccm_menu_red_coins"
+  },
+  {
+    "name": "1UP Block",
+    "type": "toggle",
+    "img": "images/items/blocks/yellow_box.png",
+    "codes": "ccm_menu_1up_block"
+  },
+  {
+    "name": "1UP",
+    "type": "toggle",
+    "img": "images/items/collectables/1up.png",
+    "codes": "ccm_menu_1up"
+  },
+  {
+    "name": "1UP Trigger",
+    "type": "toggle",
+    "img": "images/items/triggers/1up_trigger.png",
+    "codes": "ccm_menu_1up_trigger"
+  },
+
+  // Stars or Missions
+  {
+    "name": "Freestanding Stars",
+    "type": "toggle",
+    "img": "images/items/objects/power_star.png",
+    "codes": "ccm_menu_freestanding_star"
+  },
+  {
+    "name": "Cannon",
+    "type": "toggle",
+    "img": "images/items/objects/unlock_cannon.png",
+    "codes": "ccm_menu_cannons"
+  },
+  {
+    "name": "Snowman Body",
+    "type": "toggle",
+    "img": "images/items/objects/ship.png",
+    "codes": "ccm_menu_snowman_body"
+  },
+  {
+    "name": "Big Penguin",
+    "type": "toggle",
+    "img": "images/items/character/penguin.png",
+    "codes": "ccm_menu_big_penguin"
+  },
+  {
+    "name": "Baby Penguin",
+    "type": "toggle",
+    "img": "images/items/character/penguin.png",
+    "codes": "ccm_menu_baby_penguin"
+  },
+  {
+    "name": "Bob-omb Buddy",
+    "type": "toggle",
+    "img": "images/items/character/bob_omb_buddy.png",
+    "codes": "ccm_menu_bob_omb_buddy"
+  },
+  {
+    "name": "Mr Blizzards",
+    "type": "toggle",
+    "img": "images/items/enemies/mr_blizzard.png",
+    "codes": "ccm_menu_mr_blizzards"
+  },
+  {
+    "name": "Spindrifts",
+    "type": "toggle",
+    "img": "images/items/enemies/spindrift.png",
+    "codes": "ccm_menu_spindrifts"
+  },
+
+  // Movement
+  {
+    "name": "Triple jump",
+    "type": "toggle",
+    "img": "images/items/mario/triple_jump.jpg",
+    "codes": "ccm_menu_mario_triple_jump"
+  },
+  {
+    "name": "Long jump",
+    "type": "toggle",
+    "img": "images/items/mario/long_jump.jpg",
+    "codes": "ccm_menu_mario_long_jump"
+  },
+  {
+    "name": "Backflip",
+    "type": "toggle",
+    "img": "images/items/mario/backflip.jpg",
+    "codes": "ccm_menu_mario_backflip"
+  },
+  {
+    "name": "Side flip",
+    "type": "toggle",
+    "img": "images/items/mario/side_flip.png",
+    "codes": "ccm_menu_mario_side_flip"
+  },
+  {
+    "name": "Wall kick",
+    "type": "toggle",
+    "img": "images/items/mario/wall_kick.png",
+    "codes": "ccm_menu_mario_wall_kick"
+  },
+  {
+    "name": "Dive",
+    "type": "toggle",
+    "img": "images/items/mario/dive.png",
+    "codes": "ccm_menu_mario_dive"
+  },
+  {
+    "name": "Ground pound",
+    "type": "toggle",
+    "img": "images/items/mario/ground_pound.jpg",
+    "codes": "ccm_menu_mario_ground_pound"
+  },
+  {
+    "name": "Kick",
+    "type": "toggle",
+    "img": "images/items/mario/kick.png",
+    "codes": "ccm_menu_mario_kick"
+  },
+  {
+    "name": "Climb",
+    "type": "toggle",
+    "img": "images/items/mario/climb.jpg",
+    "codes": "ccm_menu_mario_climb"
+  },
+  {
+    "name": "Ledge grab",
+    "type": "toggle",
+    "img": "images/items/mario/ledge_grab.jpg",
+    "codes": "ccm_menu_mario_ledge_grab"
+  }
+]

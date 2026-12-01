@@ -200,7 +200,8 @@
         "sections": [
           {
             "name": "H Ring Coins",
-            "item_count": 1,
+            "clear_as_group": false,
+            "item_count": 8,
             "access_rules": [
               "bob_menu_h_coin_rings"
             ]
