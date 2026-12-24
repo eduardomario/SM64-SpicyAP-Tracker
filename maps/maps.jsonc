@@ -58,5 +58,11 @@
     "location_size": 36,
     "location_border_thickness": 4,
     "img": "images/maps/hmc.png"
+  },
+  {
+    "name": "lll",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/lll.png"
   }
 ]

@@ -1,0 +1,55 @@
+{
+  "lll_item_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "5, 5",
+            "h_alignment": "left",
+            "rows": [
+              [
+                "lll_menu_single_coins",
+                "lll_menu_h_coin_lines",
+                "lll_menu_h_coin_rings",
+                "lll_menu_red_coins",
+                "lll_menu_1up_trigger",
+                "lll_menu_1up",
+                "lll_menu_koopa_shell",
+                "lll_menu_crazy_boxes"
+              ],
+              [
+                "lll_menu_freestanding_star",
+                "lll_menu_wing_box",
+                "lll_menu_bullies",
+                "lll_menu_mr_is",
+                "lll_menu_big_bullies",
+                "lll_menu_chessboard_platforms",
+                "lll_menu_rolling_log",
+                "lll_menu_bowser_puzzle"
+              ],
+              [
+                "lll_menu_mario_triple_jump",
+                "lll_menu_mario_long_jump",
+                "lll_menu_mario_backflip",
+                "lll_menu_mario_side_flip",
+                "lll_menu_mario_wall_kick",
+                "lll_menu_mario_dive",
+                "lll_menu_mario_ground_pound",
+                "lll_menu_mario_kick",
+                "lll_menu_mario_climb",
+                "lll_menu_mario_ledge_grab"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

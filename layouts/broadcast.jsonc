@@ -37,6 +37,10 @@
           {
             "type": "layout",
             "key": "hmc_item_grid"
+          },
+          {
+            "type": "layout",
+            "key": "lll_item_grid"
           }
         ]
       }

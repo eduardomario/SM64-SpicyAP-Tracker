@@ -254,6 +254,41 @@
               ]
             }
           ]
+        },
+        {
+          "title": "Lethal Lava Land",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "lll"
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

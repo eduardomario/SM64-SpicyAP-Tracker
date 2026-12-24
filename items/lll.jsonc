@@ -1,0 +1,163 @@
+[
+  // Collectables
+  {
+    "name": "Single Coins",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "codes": "lll_menu_single_coins"
+  },
+  {
+    "name": "Horizontal Coin Lines",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "codes": "lll_menu_h_coin_lines"
+  },
+  {
+    "name": "Horizontal Coin Rings",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "codes": "lll_menu_h_coin_rings"
+  },
+  {
+    "name": "Red Coins",
+    "type": "toggle",
+    "img": "images/items/collectables/red_coin.png",
+    "codes": "lll_menu_red_coins"
+  },
+  {
+    "name": "1UP Trigger",
+    "type": "toggle",
+    "img": "images/items/triggers/1up_trigger.png",
+    "codes": "lll_menu_1up_trigger"
+  },
+  {
+    "name": "1UP",
+    "type": "toggle",
+    "img": "images/items/collectables/1up.png",
+    "codes": "lll_menu_1up"
+  },
+  {
+    "name": "Koopa Shell Block",
+    "type": "toggle",
+    "img": "images/items/blocks/yellow_box.png",
+    "codes": "lll_menu_koopa_shell"
+  },
+  {
+    "name": "Crazy Box",
+    "type": "toggle",
+    "img": "images/items/blocks/crazy_box.png",
+    "codes": "lll_menu_crazy_boxes"
+  },
+
+  // Stars or Missions
+  {
+    "name": "Freestanding Stars",
+    "type": "toggle",
+    "img": "images/items/objects/power_star.png",
+    "codes": "lll_menu_freestanding_star"
+  },
+  {
+    "name": "Wing Cap Box",
+    "type": "toggle",
+    "img": "images/items/blocks/red_box.png",
+    "codes": "lll_menu_wing_box"
+  },
+  {
+    "name": "Bullies",
+    "type": "toggle",
+    "img": "images/items/enemies/bully.png",
+    "codes": "lll_menu_bullies"
+  },
+  {
+    "name": "Mr Is",
+    "type": "toggle",
+    "img": "images/items/enemies/mr_i.png",
+    "codes": "lll_menu_mr_is"
+  },
+  {
+    "name": "Big Bullies",
+    "type": "toggle",
+    "img": "images/items/enemies/bully.png",
+    "codes": "lll_menu_big_bullies"
+  },
+  {
+    "name": "Chessboard Platforms",
+    "type": "toggle",
+    "img": "images/items/objects/lift.png",
+    "codes": "lll_menu_chessboard_platforms"
+  },
+  {
+    "name": "Rolling Log",
+    "type": "toggle",
+    "img": "images/items/objects/log.png",
+    "codes": "lll_menu_rolling_log"
+  },
+  {
+    "name": "Bowser Puzzle",
+    "type": "toggle",
+    "img": "images/items/objects/bowser_puzzle.png",
+    "codes": "lll_menu_bowser_puzzle"
+  },
+
+  // Movement
+  {
+    "name": "Triple jump",
+    "type": "toggle",
+    "img": "images/items/mario/triple_jump.jpg",
+    "codes": "lll_menu_mario_triple_jump"
+  },
+  {
+    "name": "Long jump",
+    "type": "toggle",
+    "img": "images/items/mario/long_jump.jpg",
+    "codes": "lll_menu_mario_long_jump"
+  },
+  {
+    "name": "Backflip",
+    "type": "toggle",
+    "img": "images/items/mario/backflip.jpg",
+    "codes": "lll_menu_mario_backflip"
+  },
+  {
+    "name": "Side flip",
+    "type": "toggle",
+    "img": "images/items/mario/side_flip.png",
+    "codes": "lll_menu_mario_side_flip"
+  },
+  {
+    "name": "Wall kick",
+    "type": "toggle",
+    "img": "images/items/mario/wall_kick.png",
+    "codes": "lll_menu_mario_wall_kick"
+  },
+  {
+    "name": "Dive",
+    "type": "toggle",
+    "img": "images/items/mario/dive.png",
+    "codes": "lll_menu_mario_dive"
+  },
+  {
+    "name": "Ground pound",
+    "type": "toggle",
+    "img": "images/items/mario/ground_pound.jpg",
+    "codes": "lll_menu_mario_ground_pound"
+  },
+  {
+    "name": "Kick",
+    "type": "toggle",
+    "img": "images/items/mario/kick.png",
+    "codes": "lll_menu_mario_kick"
+  },
+  {
+    "name": "Climb",
+    "type": "toggle",
+    "img": "images/items/mario/climb.jpg",
+    "codes": "lll_menu_mario_climb"
+  },
+  {
+    "name": "Ledge grab",
+    "type": "toggle",
+    "img": "images/items/mario/ledge_grab.jpg",
+    "codes": "lll_menu_mario_ledge_grab"
+  }
+]
