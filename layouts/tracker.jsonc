@@ -289,6 +289,286 @@
               ]
             }
           ]
+        },
+        {
+          "title": "Shifting Sand Land",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "ssl"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dire, Dire Docks",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "ddd"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Snowman's Land",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "sl"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Wet-Dry World",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "wdw"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tall, Tall Mountain",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "ttm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tiny-Huge Island",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "thi"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tick Tock Clock",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "ttc"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Rainbow Ride",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "rr"
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

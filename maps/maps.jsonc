@@ -64,5 +64,53 @@
     "location_size": 36,
     "location_border_thickness": 4,
     "img": "images/maps/lll.png"
+  },
+  {
+    "name": "ssl",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/ssl.png"
+  },
+  {
+    "name": "ddd",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/ddd.png"
+  },
+  {
+    "name": "sl",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/sl.png"
+  },
+  {
+    "name": "wdw",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/wdw.png"
+  },
+  {
+    "name": "ttm",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/ttm.png"
+  },
+  {
+    "name": "thi",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/thi.png"
+  },
+  {
+    "name": "ttc",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/ttc.png"
+  },
+  {
+    "name": "rr",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/rr.png"
   }
 ]
