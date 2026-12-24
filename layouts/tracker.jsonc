@@ -569,6 +569,321 @@
               ]
             }
           ]
+        },
+        {
+          "title": "The Princess's Secret Slide",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "pss"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Secret Aquarium",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "sa"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tower of the Wing Cap",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "totwc"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bowser in the Dark World",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "bitdw"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Cavern of the Metal Cap",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "cotmc"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vanish Cap Under the Moat",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "vcutm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bowser in the Fire Sea",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "bitfs"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Wing Mario over the Rainbow",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "wmotr"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bowser in the Sky",
+          "content": [
+            {
+              "type": "dock",
+              "dropshadow": true,
+              "content": [
+                {
+                  "type": "dock",
+                  "dock": "bottom",
+                  "content": [
+                    {
+                      "type": "group",
+                      "header": "Items",
+                      "dock": "left",
+                      "margin": "0,0,3,0",
+                      "content": {
+                        "type": "layout",
+                        "h_alignment": "center",
+                        "v_alignment": "center",
+                        "key": "lll_item_grid"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "map",
+                  "maps": [
+                    "bits"
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

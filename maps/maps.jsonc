@@ -112,5 +112,59 @@
     "location_size": 36,
     "location_border_thickness": 4,
     "img": "images/maps/rr.png"
+  },
+  {
+    "name": "pss",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/pss.png"
+  },
+  {
+    "name": "sa",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/sa.png"
+  },
+  {
+    "name": "totwc",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/totwc.png"
+  },
+  {
+    "name": "bitdw",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/bitdw.png"
+  },
+  {
+    "name": "cotmc",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/cotmc.png"
+  },
+  {
+    "name": "vcutm",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/vcutm.png"
+  },
+  {
+    "name": "bitfs",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/bitfs.png"
+  },
+  {
+    "name": "wmotr",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/wmotr.png"
+  },
+  {
+    "name": "bits",
+    "location_size": 36,
+    "location_border_thickness": 4,
+    "img": "images/maps/bits.png"
   }
 ]
