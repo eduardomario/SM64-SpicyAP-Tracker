@@ -1,12 +1,6 @@
 [
   // Collectables
   {
-    "name": "Blue Coin Box",
-    "type": "toggle",
-    "img": "images/items/collectables/blue_coin.png",
-    "codes": "bbh_menu_blue_coin_boxes"
-  },
-  {
     "name": "10 Coin Blocks",
     "type": "toggle",
     "img": "images/items/blocks/yellow_box.png",
@@ -17,6 +11,12 @@
     "type": "toggle",
     "img": "images/items/collectables/red_coin.png",
     "codes": "bbh_menu_red_coins"
+  },
+  {
+    "name": "Blue Coin Box",
+    "type": "toggle",
+    "img": "images/items/collectables/blue_coin.png",
+    "codes": "bbh_menu_blue_coin_boxes"
   },
   {
     "name": "1UP Block",

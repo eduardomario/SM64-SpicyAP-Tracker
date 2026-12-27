@@ -4,7 +4,35 @@
     "name": "Single Coins",
     "type": "toggle",
     "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_s.png",
     "codes": "ccm_menu_single_coins"
+  },
+  {
+    "name": "Horizontal Coin Lines",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_hl.png",
+    "codes": "ccm_menu_h_coin_lines"
+  },
+  {
+    "name": "Vertical Coin Lines",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_vl.png",
+    "codes": "ccm_menu_v_coin_lines"
+  },
+  {
+    "name": "Coin Arrow",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/arrow.png",
+    "codes": "ccm_menu_coin_arrows"
+  },
+  {
+    "name": "Red Coins",
+    "type": "toggle",
+    "img": "images/items/collectables/red_coin.png",
+    "codes": "ccm_menu_red_coins"
   },
   {
     "name": "Blue Coins",
@@ -17,30 +45,6 @@
     "type": "toggle",
     "img": "images/items/collectables/blue_coin.png",
     "codes": "ccm_menu_blue_coin_boxes"
-  },
-  {
-    "name": "Horizontal Coin Lines",
-    "type": "toggle",
-    "img": "images/items/collectables/yellow_coin.png",
-    "codes": "ccm_menu_h_coin_lines"
-  },
-  {
-    "name": "Coin Arrow",
-    "type": "toggle",
-    "img": "images/items/collectables/yellow_coin.png",
-    "codes": "ccm_menu_coin_arrows"
-  },
-  {
-    "name": "Vertical Coin Lines",
-    "type": "toggle",
-    "img": "images/items/collectables/yellow_coin.png",
-    "codes": "ccm_menu_v_coin_lines"
-  },
-  {
-    "name": "Red Coins",
-    "type": "toggle",
-    "img": "images/items/collectables/red_coin.png",
-    "codes": "ccm_menu_red_coins"
   },
   {
     "name": "1UP Block",

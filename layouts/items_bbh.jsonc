@@ -15,9 +15,9 @@
             "h_alignment": "left",
             "rows": [
               [
-                "bbh_menu_blue_coin_boxes",
                 "bbh_menu_10_coin_blocks",
                 "bbh_menu_red_coins",
+                "bbh_menu_blue_coin_boxes",
                 "bbh_menu_1up_block",
                 "bbh_menu_1up",
                 "bbh_menu_crate_boxes",

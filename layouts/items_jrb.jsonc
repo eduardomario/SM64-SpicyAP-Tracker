@@ -15,13 +15,13 @@
             "h_alignment": "left",
             "rows": [
               [
-                "jrb_menu_blue_coin_boxes",
                 "jrb_menu_h_coin_lines",
                 "jrb_menu_h_coin_rings",
                 "jrb_menu_v_coin_lines",
                 "jrb_menu_v_coin_rings",
                 "jrb_menu_3_coin_blocks",
                 "jrb_menu_red_coins",
+                "jrb_menu_blue_coin_boxes",
                 "jrb_menu_1up",
                 "jrb_menu_1up_trigger"
               ],

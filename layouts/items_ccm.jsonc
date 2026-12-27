@@ -16,12 +16,12 @@
             "rows": [
               [
                 "ccm_menu_single_coins",
-                "ccm_menu_single_blue_coins",
-                "ccm_menu_blue_coin_boxes",
                 "ccm_menu_h_coin_lines",
                 "ccm_menu_coin_arrows",
                 "ccm_menu_v_coin_lines",
                 "ccm_menu_red_coins",
+                "ccm_menu_single_blue_coins",
+                "ccm_menu_blue_coin_boxes",
                 "ccm_menu_1up_block",
                 "ccm_menu_1up",
                 "ccm_menu_1up_trigger"

@@ -1,33 +1,31 @@
 [
   // Collectables
   {
-    "name": "Blue Coin Box",
-    "type": "toggle",
-    "img": "images/items/collectables/blue_coin.png",
-    "codes": "jrb_menu_blue_coin_boxes"
-  },
-  {
     "name": "Horizontal Coin Lines",
     "type": "toggle",
     "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_hl.png",
     "codes": "jrb_menu_h_coin_lines"
   },
   {
     "name": "Horizontal Coin Rings",
     "type": "toggle",
     "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_hr.png",
     "codes": "jrb_menu_h_coin_rings"
   },
   {
     "name": "Vertical Coin Lines",
     "type": "toggle",
     "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_vl.png",
     "codes": "jrb_menu_v_coin_lines"
   },
   {
     "name": "Vertical Coin Rings",
     "type": "toggle",
     "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_vr.png",
     "codes": "jrb_menu_v_coin_rings"
   },
   {
@@ -41,6 +39,12 @@
     "type": "toggle",
     "img": "images/items/collectables/red_coin.png",
     "codes": "jrb_menu_red_coins"
+  },
+  {
+    "name": "Blue Coin Box",
+    "type": "toggle",
+    "img": "images/items/collectables/blue_coin.png",
+    "codes": "jrb_menu_blue_coin_boxes"
   },
   {
     "name": "1UP",

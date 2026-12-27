@@ -4,18 +4,21 @@
     "name": "Single Coins",
     "type": "toggle",
     "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_s.png",
     "codes": "lll_menu_single_coins"
   },
   {
     "name": "Horizontal Coin Lines",
     "type": "toggle",
     "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_hl.png",
     "codes": "lll_menu_h_coin_lines"
   },
   {
     "name": "Horizontal Coin Rings",
     "type": "toggle",
     "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_hr.png",
     "codes": "lll_menu_h_coin_rings"
   },
   {

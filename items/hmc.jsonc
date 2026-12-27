@@ -4,31 +4,34 @@
     "name": "Single Coins",
     "type": "toggle",
     "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_s.png",
     "codes": "hmc_menu_single_coins"
   },
   {
     "name": "Horizontal Coin Lines",
     "type": "toggle",
     "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_hl.png",
     "codes": "hmc_menu_h_coin_lines"
   },
   {
     "name": "Horizontal Coin Rings",
     "type": "toggle",
     "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_hr.png",
     "codes": "hmc_menu_h_coin_rings"
-  },
-  {
-    "name": "Blue Coin Box",
-    "type": "toggle",
-    "img": "images/items/collectables/blue_coin.png",
-    "codes": "hmc_menu_blue_coin_boxes"
   },
   {
     "name": "Red Coins",
     "type": "toggle",
     "img": "images/items/collectables/red_coin.png",
     "codes": "hmc_menu_red_coins"
+  },
+  {
+    "name": "Blue Coin Box",
+    "type": "toggle",
+    "img": "images/items/collectables/blue_coin.png",
+    "codes": "hmc_menu_blue_coin_boxes"
   },
   {
     "name": "1UP Block",
