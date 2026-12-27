@@ -41,6 +41,10 @@
           {
             "type": "layout",
             "key": "lll_item_grid"
+          },
+          {
+            "type": "layout",
+            "key": "totwc_item_grid"
           }
         ]
       }

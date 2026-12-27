@@ -9,6 +9,7 @@ COINS_LOCATION_ID = 4000000
 STAGES_INDEX = {
 	['bob'] = 0,
 	['wf'] = 1000,
+	['totwc'] = 18000
 }
 LOCATION_MAPPING = {
 	-- Missions/Buddy/Blocks 1up
@@ -194,8 +195,8 @@ LOCATION_MAPPING = {
 	[BASE_LOCATION_ID + 237] = { { "Bowser in the Dark World - Near Goombas Block 1-Up" } },
 
 	-- Tower of the Wing Cap
-	[BASE_LOCATION_ID + 181] = { { "Tower of the Wing Cap - Switch" } },
-	[BASE_LOCATION_ID + 140] = { { "Tower of the Wing Cap - Red Coins" } },
+	[BASE_LOCATION_ID + 181] = { { "@Tower of the Wing Cap/Center Tower/Cap Switch" } },
+	[BASE_LOCATION_ID + 140] = { { "@Tower of the Wing Cap/Center Tower/Red Coins" } },
 
 	-- Cavern of the Metal Cap
 	[BASE_LOCATION_ID + 182] = { { "Cavern of the Metal Cap - Switch" } },
@@ -478,7 +479,7 @@ LOCATION_MAPPING = {
 	[BASE_LOCATION_ID + COLLECTABLE_INDEX + 822] = { { "Tiny-Huge Island - 3 Coins Block" } },
 
 	-- Tower of the Wing Cap
-	[BASE_LOCATION_ID + COLLECTABLE_INDEX + 823] = { { "Tower of the Wing Cap - Wing Cap Block" } },
+	[BASE_LOCATION_ID + COLLECTABLE_INDEX + 823] = { { "@Tower of the Wing Cap/Center Tower/Wing Cap Box" } },
 
 	-- Tick Tock Clock
 	[BASE_LOCATION_ID + COLLECTABLE_INDEX + 824] = { { "Tick Tock Clock - Above Timed Jumps on Moving Bars 3 Coins Block" } },
@@ -698,12 +699,15 @@ LOCATION_MAPPING = {
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 5] = { { "Whomp's Fortress - Thwomp Red Coin" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 6] = { { "Whomp's Fortress - Floating Isle Red Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 7] = { { "Whomp's Fortress - Floating Isle Red Coin 2" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 8] = { { "Whomp's Fortress - Grass Cork Box Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 9] = { { "Whomp's Fortress - Grass Cork Box Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 10] = { { "Whomp's Fortress - Grass Cork Box Coin 3" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 11] = { { "Whomp's Fortress - Below Shoot into the Wild Blue Cork Box Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 12] = { { "Whomp's Fortress - Below Shoot into the Wild Blue Cork Box Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 13] = { { "Whomp's Fortress - Below Shoot into the Wild Blue Cork Box Coin 3" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 14] = { { "Whomp's Fortress - Flower Patch Coin Ring Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 15] = { { "Whomp's Fortress - Flower Patch Coin Ring Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 16] = { { "Whomp's Fortress - Flower Patch Coin Ring Coin 3" } },
@@ -712,25 +716,30 @@ LOCATION_MAPPING = {
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 19] = { { "Whomp's Fortress - Flower Patch Coin Ring Coin 6" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 20] = { { "Whomp's Fortress - Flower Patch Coin Ring Coin 7" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 21] = { { "Whomp's Fortress - Flower Patch Coin Ring Coin 8" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 22] = { { "Whomp's Fortress - Dirt Ramp Coin Line Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 23] = { { "Whomp's Fortress - Dirt Ramp Coin Line Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 24] = { { "Whomp's Fortress - Dirt Ramp Coin Line Coin 3" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 25] = { { "Whomp's Fortress - Dirt Ramp Coin Line Coin 4" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 26] = { { "Whomp's Fortress - Dirt Ramp Coin Line Coin 5" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 27] = { { "Whomp's Fortress - Cannon Coin Line Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 28] = { { "Whomp's Fortress - Cannon Coin Line Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 29] = { { "Whomp's Fortress - Cannon Coin Line Coin 3" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 30] = { { "Whomp's Fortress - Cannon Coin Line Coin 4" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 31] = { { "Whomp's Fortress - Cannon Coin Line Coin 5" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 32] = { { "Whomp's Fortress - Rotating Plank Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 33] = { { "Whomp's Fortress - Rotating Plank Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 34] = { { "Whomp's Fortress - Rotating Plank Coin 3" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 35] = { { "Whomp's Fortress - Rotating Plank Coin 4" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 36] = { { "Whomp's Fortress - Narrow Plank Coin Line Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 37] = { { "Whomp's Fortress - Narrow Plank Coin Line Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 38] = { { "Whomp's Fortress - Narrow Plank Coin Line Coin 3" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 39] = { { "Whomp's Fortress - Narrow Plank Coin Line Coin 4" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 40] = { { "Whomp's Fortress - Narrow Plank Coin Line Coin 5" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 41] = { { "Whomp's Fortress - Water Coin Ring Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 42] = { { "Whomp's Fortress - Water Coin Ring Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 43] = { { "Whomp's Fortress - Water Coin Ring Coin 3" } },
@@ -739,11 +748,13 @@ LOCATION_MAPPING = {
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 46] = { { "Whomp's Fortress - Water Coin Ring Coin 6" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 47] = { { "Whomp's Fortress - Water Coin Ring Coin 7" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 48] = { { "Whomp's Fortress - Water Coin Ring Coin 8" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 49] = { { "Whomp's Fortress - Stone Ramp Coin Line Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 50] = { { "Whomp's Fortress - Stone Ramp Coin Line Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 51] = { { "Whomp's Fortress - Stone Ramp Coin Line Coin 3" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 52] = { { "Whomp's Fortress - Stone Ramp Coin Line Coin 4" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 53] = { { "Whomp's Fortress - Stone Ramp Coin Line Coin 5" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 54] = { { "Whomp's Fortress - Whomp 1 Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 55] = { { "Whomp's Fortress - Whomp 1 Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 56] = { { "Whomp's Fortress - Whomp 1 Coin 3" } },
@@ -754,9 +765,11 @@ LOCATION_MAPPING = {
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 61] = { { "Whomp's Fortress - Whomp 2 Coin 3" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 62] = { { "Whomp's Fortress - Whomp 2 Coin 4" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 63] = { { "Whomp's Fortress - Whomp 2 Coin 5" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 64] = { { "Whomp's Fortress - Staircase Piranha Plant Blue Coin" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 65] = { { "Whomp's Fortress - Flower Patch Piranha Plant Blue Coin" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 66] = { { "Whomp's Fortress - Rotating Plank Piranha Plant Blue Coin" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 67] = { { "Whomp's Fortress - Shoot into the Wild Blue Coin Ring Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 68] = { { "Whomp's Fortress - Shoot into the Wild Blue Coin Ring Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 69] = { { "Whomp's Fortress - Shoot into the Wild Blue Coin Ring Coin 3" } },
@@ -765,20 +778,24 @@ LOCATION_MAPPING = {
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 72] = { { "Whomp's Fortress - Shoot into the Wild Blue Coin Ring Coin 6" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 73] = { { "Whomp's Fortress - Shoot into the Wild Blue Coin Ring Coin 7" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 74] = { { "Whomp's Fortress - Shoot into the Wild Blue Coin Ring Coin 8" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 75] = { { "Whomp's Fortress - Whomp 1 Coin 6" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 76] = { { "Whomp's Fortress - Whomp 1 Coin 7" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 77] = { { "Whomp's Fortress - Whomp 1 Coin 8" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 78] = { { "Whomp's Fortress - Whomp 1 Coin 9" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 79] = { { "Whomp's Fortress - Whomp 1 Coin 10" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 80] = { { "Whomp's Fortress - Whomp 2 Coin 6" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 81] = { { "Whomp's Fortress - Whomp 2 Coin 7" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 82] = { { "Whomp's Fortress - Whomp 2 Coin 8" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 83] = { { "Whomp's Fortress - Whomp 2 Coin 9" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 84] = { { "Whomp's Fortress - Whomp 2 Coin 10" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 85] = { { "Whomp's Fortress - Blue Coin Block Blue Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 86] = { { "Whomp's Fortress - Blue Coin Block Blue Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 87] = { { "Whomp's Fortress - Blue Coin Block Blue Coin 3" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 88] = { { "Whomp's Fortress - Blue Coin Block Blue Coin 4" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 89] = { { "Whomp's Fortress - Floating Isle Coin Ring Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 90] = { { "Whomp's Fortress - Floating Isle Coin Ring Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 91] = { { "Whomp's Fortress - Floating Isle Coin Ring Coin 3" } },
@@ -787,12 +804,76 @@ LOCATION_MAPPING = {
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 94] = { { "Whomp's Fortress - Floating Isle Coin Ring Coin 6" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 95] = { { "Whomp's Fortress - Floating Isle Coin Ring Coin 7" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 96] = { { "Whomp's Fortress - Floating Isle Coin Ring Coin 8" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 97] = { { "Whomp's Fortress - Coin Arrow Coin 1" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 98] = { { "Whomp's Fortress - Coin Arrow Coin 2" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 99] = { { "Whomp's Fortress - Coin Arrow Coin 3" } },
+
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 100] = { { "Whomp's Fortress - Coin Arrow Coin 4" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 101] = { { "Whomp's Fortress - Coin Arrow Coin 5" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 102] = { { "Whomp's Fortress - Coin Arrow Coin 6" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 103] = { { "Whomp's Fortress - Coin Arrow Coin 7" } },
 	[COINS_LOCATION_ID + STAGES_INDEX['wf'] + 104] = { { "Whomp's Fortress - Coin Arrow Coin 8" } },
+
+	-- Tower of the Wing Cap
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc']] = { { "@Tower of the Wing Cap/1st Ring/Red Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 1] = { { "@Tower of the Wing Cap/1st Ring/Red Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 2] = { { "@Tower of the Wing Cap/1st Ring/Red Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 3] = { { "@Tower of the Wing Cap/2nd Ring/Red Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 4] = { { "@Tower of the Wing Cap/3rd Ring/Red Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 5] = { { "@Tower of the Wing Cap/3rd Ring/Red Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 6] = { { "@Tower of the Wing Cap/4th Ring/Red Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 7] = { { "@Tower of the Wing Cap/4th Ring/Red Coin" } },
+
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 8] = { { "@Tower of the Wing Cap/1st Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 9] = { { "@Tower of the Wing Cap/1st Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 10] = { { "@Tower of the Wing Cap/1st Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 11] = { { "@Tower of the Wing Cap/1st Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 12] = { { "@Tower of the Wing Cap/1st Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 13] = { { "@Tower of the Wing Cap/1st Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 14] = { { "@Tower of the Wing Cap/2nd Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 15] = { { "@Tower of the Wing Cap/2nd Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 16] = { { "@Tower of the Wing Cap/2nd Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 17] = { { "@Tower of the Wing Cap/3rd Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 18] = { { "@Tower of the Wing Cap/3rd Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 19] = { { "@Tower of the Wing Cap/3rd Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 20] = { { "@Tower of the Wing Cap/4th Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 21] = { { "@Tower of the Wing Cap/4th Line/Coin" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 22] = { { "@Tower of the Wing Cap/4th Line/Coin" } },
+
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 23] = { { "@Tower of the Wing Cap/1st Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 24] = { { "@Tower of the Wing Cap/1st Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 25] = { { "@Tower of the Wing Cap/1st Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 26] = { { "@Tower of the Wing Cap/1st Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 27] = { { "@Tower of the Wing Cap/1st Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 28] = { { "@Tower of the Wing Cap/1st Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 29] = { { "@Tower of the Wing Cap/1st Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 30] = { { "@Tower of the Wing Cap/1st Ring/V Ring Coins" } },
+
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 31] = { { "@Tower of the Wing Cap/2nd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 32] = { { "@Tower of the Wing Cap/2nd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 33] = { { "@Tower of the Wing Cap/2nd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 34] = { { "@Tower of the Wing Cap/2nd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 35] = { { "@Tower of the Wing Cap/2nd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 36] = { { "@Tower of the Wing Cap/2nd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 37] = { { "@Tower of the Wing Cap/2nd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 38] = { { "@Tower of the Wing Cap/2nd Ring/V Ring Coins" } },
+
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 39] = { { "@Tower of the Wing Cap/3rd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 40] = { { "@Tower of the Wing Cap/3rd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 41] = { { "@Tower of the Wing Cap/3rd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 42] = { { "@Tower of the Wing Cap/3rd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 43] = { { "@Tower of the Wing Cap/3rd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 44] = { { "@Tower of the Wing Cap/3rd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 45] = { { "@Tower of the Wing Cap/3rd Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 46] = { { "@Tower of the Wing Cap/3rd Ring/V Ring Coins" } },
+
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 47] = { { "@Tower of the Wing Cap/4th Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 48] = { { "@Tower of the Wing Cap/4th Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 49] = { { "@Tower of the Wing Cap/4th Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 50] = { { "@Tower of the Wing Cap/4th Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 51] = { { "@Tower of the Wing Cap/4th Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 52] = { { "@Tower of the Wing Cap/4th Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 53] = { { "@Tower of the Wing Cap/4th Ring/V Ring Coins" } },
+	[COINS_LOCATION_ID + STAGES_INDEX['totwc'] + 54] = { { "@Tower of the Wing Cap/4th Ring/V Ring Coins" } },
 }

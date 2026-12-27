@@ -1,0 +1,236 @@
+[
+  {
+    "name": "Tower of the Wing Cap",
+    "chest_unopened_img": "images/items/collectables/yellow_coin.png",
+    "chest_opened_img": "images/items/collectables/collected_coin.png",
+    "children": [
+      {
+        "name": "1st Line",
+        "sections": [
+          {
+            "name": "Coins",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_single_coins"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "totwc",
+            "x": 500,
+            "y": 300
+          }
+        ]
+      },
+      {
+        "name": "1st Ring",
+        "sections": [
+          {
+            "name": "V Ring Coins",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_v_coin_rings"
+            ]
+          },
+          {
+            "name": "Red Coin",
+            "chest_unopened_img": "images/items/collectables/red_coin.png",
+            "chest_opened_img": "images/items/collectables/collected_coin.png",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_red_coins"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "totwc",
+            "x": 400,
+            "y": 100
+          }
+        ]
+      },
+      {
+        "name": "2nd Line",
+        "sections": [
+          {
+            "name": "Coins",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_single_coins"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "totwc",
+            "x": 250,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "2nd Ring",
+        "sections": [
+          {
+            "name": "V Ring Coins",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_v_coin_rings"
+            ]
+          },
+          {
+            "name": "Red Coin",
+            "chest_unopened_img": "images/items/collectables/red_coin.png",
+            "chest_opened_img": "images/items/collectables/collected_coin.png",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_red_coins"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "totwc",
+            "x": 150,
+            "y": 300
+          }
+        ]
+      },
+      {
+        "name": "3rd Line",
+        "sections": [
+          {
+            "name": "Coins",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_single_coins"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "totwc",
+            "x": 250,
+            "y": 400
+          }
+        ]
+      },
+      {
+        "name": "3rd Ring",
+        "sections": [
+          {
+            "name": "V Ring Coins",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_v_coin_rings"
+            ]
+          },
+          {
+            "name": "Red Coin",
+            "chest_unopened_img": "images/items/collectables/red_coin.png",
+            "chest_opened_img": "images/items/collectables/collected_coin.png",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_red_coins"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "totwc",
+            "x": 400,
+            "y": 500
+          }
+        ]
+      },
+      {
+        "name": "4th Line",
+        "sections": [
+          {
+            "name": "Coins",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_single_coins"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "totwc",
+            "x": 550,
+            "y": 400
+          }
+        ]
+      },
+      {
+        "name": "4th Ring",
+        "sections": [
+          {
+            "name": "V Ring Coins",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_v_coin_rings"
+            ]
+          },
+          {
+            "name": "Red Coin",
+            "chest_unopened_img": "images/items/collectables/red_coin.png",
+            "chest_opened_img": "images/items/collectables/collected_coin.png",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_red_coins"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "totwc",
+            "x": 650,
+            "y": 300
+          }
+        ]
+      },
+      {
+        "name": "Center Tower",
+        "sections": [
+          {
+            "name": "Red Coins",
+            "item_count": 1,
+            "chest_unopened_img": "images/items/objects/power_star.png",
+            "chest_opened_img": "images/items/objects/collected_power_star.png",
+            "access_rules": [
+              "totwc_menu_red_coins"
+            ]
+          },
+          {
+            "name": "Cap Switch",
+            "item_count": 1,
+            "chest_unopened_img": "images/items/objects/wing_switch.png",
+            "chest_opened_img": "images/items/objects/collected_cap_switch.png",
+            "access_rules": [
+              "totwc_menu_cap_switch"
+            ]
+          },
+          {
+            "name": "Wing Cap Box",
+            "chest_unopened_img": "images/items/blocks/red_box.png",
+            "chest_opened_img": "images/items/blocks/collected_box.png",
+            "item_count": 1,
+            "access_rules": [
+              "totwc_menu_wing_box"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "totwc",
+            "x": 400,
+            "y": 300
+          }
+        ]
+      }
+    ]
+  }
+]

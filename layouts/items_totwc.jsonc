@@ -1,0 +1,42 @@
+{
+  "totwc_item_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "5, 5",
+            "h_alignment": "left",
+            "rows": [
+              [
+                "totwc_menu_single_coins",
+                "totwc_menu_v_coin_rings",
+                "totwc_menu_red_coins",
+                "totwc_menu_cap_switch",
+                "totwc_menu_wing_box"
+              ],
+              [
+                "totwc_menu_mario_triple_jump",
+                "totwc_menu_mario_long_jump",
+                "totwc_menu_mario_backflip",
+                "totwc_menu_mario_side_flip",
+                "totwc_menu_mario_wall_kick",
+                "totwc_menu_mario_dive",
+                "totwc_menu_mario_ground_pound",
+                "totwc_menu_mario_kick",
+                "totwc_menu_mario_climb",
+                "totwc_menu_mario_ledge_grab"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

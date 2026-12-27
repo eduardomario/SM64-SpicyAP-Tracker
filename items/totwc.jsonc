@@ -1,0 +1,99 @@
+[
+  // Collectables
+  {
+    "name": "Single Coins",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_s.png",
+    "codes": "totwc_menu_single_coins"
+  },
+  {
+    "name": "Vertical Coin Rings",
+    "type": "toggle",
+    "img": "images/items/collectables/yellow_coin.png",
+    "img_mods": "overlay|images/items/overlays/letter_vr.png",
+    "codes": "totwc_menu_v_coin_rings"
+  },
+  {
+    "name": "Red Coins",
+    "type": "toggle",
+    "img": "images/items/collectables/red_coin.png",
+    "codes": "totwc_menu_red_coins"
+  },
+
+  // Stars or Missions
+  {
+    "name": "Cap Switch",
+    "type": "toggle",
+    "img": "images/items/objects/wing_switch.png",
+    "codes": "totwc_menu_cap_switch"
+  },
+  {
+    "name": "Wing Cap Box",
+    "type": "toggle",
+    "img": "images/items/blocks/red_box.png",
+    "codes": "totwc_menu_wing_box"
+  },
+
+  // Movement
+  {
+    "name": "Triple jump",
+    "type": "toggle",
+    "img": "images/items/mario/triple_jump.jpg",
+    "codes": "totwc_menu_mario_triple_jump"
+  },
+  {
+    "name": "Long jump",
+    "type": "toggle",
+    "img": "images/items/mario/long_jump.jpg",
+    "codes": "totwc_menu_mario_long_jump"
+  },
+  {
+    "name": "Backflip",
+    "type": "toggle",
+    "img": "images/items/mario/backflip.jpg",
+    "codes": "totwc_menu_mario_backflip"
+  },
+  {
+    "name": "Side flip",
+    "type": "toggle",
+    "img": "images/items/mario/side_flip.png",
+    "codes": "totwc_menu_mario_side_flip"
+  },
+  {
+    "name": "Wall kick",
+    "type": "toggle",
+    "img": "images/items/mario/wall_kick.png",
+    "codes": "totwc_menu_mario_wall_kick"
+  },
+  {
+    "name": "Dive",
+    "type": "toggle",
+    "img": "images/items/mario/dive.png",
+    "codes": "totwc_menu_mario_dive"
+  },
+  {
+    "name": "Ground pound",
+    "type": "toggle",
+    "img": "images/items/mario/ground_pound.jpg",
+    "codes": "totwc_menu_mario_ground_pound"
+  },
+  {
+    "name": "Kick",
+    "type": "toggle",
+    "img": "images/items/mario/kick.png",
+    "codes": "totwc_menu_mario_kick"
+  },
+  {
+    "name": "Climb",
+    "type": "toggle",
+    "img": "images/items/mario/climb.jpg",
+    "codes": "totwc_menu_mario_climb"
+  },
+  {
+    "name": "Ledge grab",
+    "type": "toggle",
+    "img": "images/items/mario/ledge_grab.jpg",
+    "codes": "totwc_menu_mario_ledge_grab"
+  }
+]
